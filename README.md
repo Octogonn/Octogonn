@@ -32,7 +32,7 @@ A six-person student project that detects weapons in video and alerts a live das
 - The first image upload endpoint, limited to declared JPEG and PNG types
 
 ```mermaid
-flowchart LR
+flowchart TD
   Camera --> Detector[YOLO detector] --> Risk[Risk engine] --> API[Incident API]
   API --> DB[(PostgreSQL)]
   API --> SSE[Alert stream] --> UI[React dashboard]

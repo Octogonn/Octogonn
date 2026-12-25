@@ -6,7 +6,7 @@ I like building systems end to end: deciding what they should do, designing how 
 and testing that they hold up. Seeking a paid **Summer 2027 internship** in software, backend,
 AI or cybersecurity. Orlando, FL; open to remote and relocation.
 
-[LinkedIn](https://www.linkedin.com/in/octavio-r/) · [Email](mailto:oc866988@ucf.edu)
+[Portfolio](https://octogonn.github.io/) · [LinkedIn](https://www.linkedin.com/in/octavio-r/) · [Email](mailto:oc866988@ucf.edu)
 
 ---
 

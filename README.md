@@ -1,10 +1,10 @@
 # Octavio Russo
 
-**Computer Science at UCF · Software, backend and AI systems · U.S. Army Reserve squad leader**
+**Computer Science at UCF · Software Engineering · AI Systems · Cybersecurity**
 
 I like building systems end to end: deciding what they should do, designing how the pieces fit,
 and testing that they hold up. Seeking a paid **Summer 2027 internship** in software, backend,
-AI or cybersecurity engineering. Orlando, FL; open to remote and relocation.
+AI or cybersecurity. Orlando, FL; open to remote and relocation.
 
 [LinkedIn](https://www.linkedin.com/in/octavio-r/) · [Email](mailto:oc866988@ucf.edu)
 
@@ -13,7 +13,8 @@ AI or cybersecurity engineering. Orlando, FL; open to remote and relocation.
 ## BernardOS · flagship project, actively in development
 
 A local-first personal AI operating system, designed around persistent memory, specialized
-assistants and coordinated workflows.
+assistants and coordinated workflows. It is an application-level AI orchestration platform, not
+a kernel-level operating system.
 
 I created it and lead its architecture, requirements, engineering decisions and acceptance
 reviews, using an AI-assisted engineering workflow. Started December 2026. The source is private
@@ -47,10 +48,10 @@ flowchart TD
 
 ## Toolkit
 
-Python · Java · C · FastAPI · Pydantic · REST APIs · Git · Linux
+Python · Java · C · FastAPI · Pydantic · REST APIs · Server-Sent Events · Git · Linux
 
 ## Beyond the code
 
-I lead a five-soldier squad as a CBRN Specialist in the U.S. Army Reserve and support fleet
-operations at the UCF Police Department. English and Spanish. Off the keyboard: cinema,
-photography, videography and fitness.
+I am a Specialist (E-4) and squad leader in the U.S. Army Reserve (74D CBRN Specialist) and support
+fleet operations at the UCF Police Department. English and Spanish. Interests: technology, cinema,
+fitness, hockey and Brazilian jiu-jitsu.
